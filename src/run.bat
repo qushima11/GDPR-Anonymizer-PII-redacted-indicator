@@ -1,0 +1,3 @@
+@echo off
+echo Starting GDPR Anonymizer...
+pause
